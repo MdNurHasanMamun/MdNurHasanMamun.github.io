@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Nur Hasan Mamun | Data Scientist</title>
+<meta name="description" content="Md Nur Hasan Mamun is a data scientist and doctoral student at Trine University working on the governance of AI-enabled business intelligence and predictive analytics in manufacturing.">
+<meta property="og:title" content="Md Nur Hasan Mamun | Data Scientist">
+<meta property="og:description" content="Research, publications, and open tools on reliable AI-enabled business intelligence and predictive analytics.">
+<meta property="og:image" content="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --ink: #151b2c;
+    --muted: #5a6275;
+    --line: #e4e1d9;
+    --navy: #16265a;
+    --accent: #b4532a;
+    --accent-soft: #f6ebe4;
+    --chip: #eef0f6;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1320;
+      --surface: #171c2c;
+      --ink: #eceef4;
+      --muted: #a2a9bb;
+      --line: #2a3145;
+      --navy: #aebcf0;
+      --accent: #f0a27c;
+      --accent-soft: #2b211d;
+      --chip: #222940;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16.5px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--navy); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
+
+  /* Navigation */
+  header.nav {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { font-family: var(--serif); font-weight: 600; font-size: 18px; color: var(--ink); text-decoration: none; }
+  nav ul { display: flex; gap: 26px; list-style: none; margin: 0; padding: 0; }
+  nav a { font-size: 14.5px; font-weight: 500; color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { padding: 76px 0 56px; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 300px; gap: 56px; align-items: center; }
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(38px, 5.4vw, 58px); line-height: 1.08; letter-spacing: -.015em; margin: 0 0 18px; }
+  .lede { font-size: 19px; color: var(--muted); max-width: 60ch; margin: 0 0 28px; }
+  .lede strong { color: var(--ink); font-weight: 500; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 18px; border-radius: 8px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  }
+  .btn:hover { border-color: var(--navy); color: var(--navy); }
+  .btn.primary { background: var(--navy); border-color: var(--navy); color: var(--bg); }
+  .btn.primary:hover { opacity: .9; color: var(--bg); }
+  .portrait { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); display: block; }
+
+  /* Metrics */
+  .metrics { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
+  .metrics .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .metric { padding: 26px 0; }
+  .metric + .metric { border-left: 1px solid var(--line); padding-left: 28px; }
+  .metric b { display: block; font-family: var(--serif); font-size: 36px; font-weight: 600; line-height: 1.1; }
+  .metric span { font-size: 14px; color: var(--muted); }
+  .source { font-size: 13px; color: var(--muted); padding: 10px 0 0; }
+
+  /* Sections */
+  section { padding: 68px 0 8px; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 30px; letter-spacing: -.01em; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 30px; max-width: 70ch; }
+  h3 { font-size: 17px; font-weight: 600; margin: 0 0 4px; }
+
+  .two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 44px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .tags li { background: var(--chip); border-radius: 999px; padding: 5px 13px; font-size: 14px; }
+
+  /* Publications */
+  .pubs { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .pubs li { display: grid; grid-template-columns: 64px 1fr 96px; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); align-items: start; }
+  .year { font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--accent); }
+  .pubs .title { font-weight: 600; font-size: 17px; line-height: 1.4; }
+  .pubs .meta { color: var(--muted); font-size: 15px; margin-top: 4px; }
+  .pubs .meta .me { color: var(--ink); font-weight: 500; }
+  .cites { text-align: right; }
+  .cites b { display: block; font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.1; }
+  .cites span { font-size: 12.5px; color: var(--muted); }
+
+  /* Cards */
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; display: flex; flex-direction: column; }
+  .card code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 16px; font-weight: 600; }
+  .card p { margin: 8px 0 16px; color: var(--muted); font-size: 15.5px; flex: 1; }
+  .card a { font-size: 14.5px; font-weight: 600; text-decoration: none; }
+  .note { background: var(--accent-soft); border-radius: 12px; padding: 18px 22px; margin-top: 18px; font-size: 15.5px; }
+
+  /* Timeline */
+  .timeline { border-left: 2px solid var(--line); margin: 0; padding: 0 0 0 24px; list-style: none; }
+  .timeline li { position: relative; padding-bottom: 26px; }
+  .timeline li::before { content: ""; position: absolute; left: -31px; top: 8px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .when { font-size: 13.5px; font-weight: 600; color: var(--accent); letter-spacing: .03em; }
+  .timeline p { margin: 4px 0 0; color: var(--muted); font-size: 15.5px; }
+
+  .plain { margin: 0; padding-left: 18px; }
+  .plain li { margin-bottom: 8px; }
+  .plain li::marker { color: var(--accent); }
+
+  footer { margin-top: 72px; border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  @media (max-width: 820px) {
+    nav ul { display: none; }
+    .hero { padding-top: 44px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 32px; }
+    .portrait { max-width: 240px; order: -1; }
+    .metrics .wrap { grid-template-columns: repeat(2, 1fr); }
+    .metric:nth-child(3) { border-left: 0; padding-left: 0; }
+    .metric:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .two, .cards { grid-template-columns: 1fr; }
+    .pubs li { grid-template-columns: 1fr 72px; }
+    .pubs .year { grid-column: 1 / -1; margin-bottom: -12px; font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Md Nur Hasan Mamun</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#tools">Open tools</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#service">Service</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Data Scientist &middot; Trine University</p>
+        <h1>Making AI-enabled analytics reliable enough to run a plant on.</h1>
+        <p class="lede">I am <strong>Md Nur Hasan Mamun</strong>, a data scientist and Doctor of Information Technology student. I study how business-intelligence and predictive-analytics systems fail quietly in manufacturing operations, and I build open controls that catch those failures.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://scholar.google.com/citations?user=ktFRGFYAAAAJ" rel="me noopener">Google Scholar</a>
+          <a class="btn" href="https://github.com/MdNurHasanMamun" rel="me noopener">GitHub</a>
+          <a class="btn" href="#publications">Publications</a>
+        </div>
+      </div>
+      <img class="portrait" src="photo.jpg" width="640" height="640" alt="Portrait of Md Nur Hasan Mamun">
+    </div>
+  </div>
+
+  <div class="metrics" aria-label="Citation metrics">
+    <div class="wrap">
+      <div class="metric"><b>288</b><span>citations</span></div>
+      <div class="metric"><b>6</b><span>h-index</span></div>
+      <div class="metric"><b>6</b><span>i10-index</span></div>
+      <div class="metric"><b>6</b><span>peer-reviewed articles</span></div>
+    </div>
+  </div>
+  <div class="wrap"><p class="source">Citation metrics from <a href="https://scholar.google.com/citations?user=ktFRGFYAAAAJ" rel="noopener">Google Scholar</a>, as of December 2, 2026.</p></div>
+
+  <section id="research">
+    <div class="wrap two">
+      <div>
+        <h2>Research</h2>
+        <p>A dashboard can stay green while the number on it quietly changes meaning. A maintenance model keeps producing confident predictions after the machine it learned from has been rebuilt. My work is about the governance that sits between those systems and the decisions made from them.</p>
+        <p>My current research program is an open governance framework for AI-enabled business intelligence and predictive analytics in the production, maintenance, and supply-chain decisions of small and medium-sized U.S. manufacturers. It is being built as a use-case profile of the NIST AI Risk Management Framework, with a control library and a validation protocol designed so that a control can fail its test.</p>
+      </div>
+      <div>
+        <h3>Areas of interest</h3>
+        <ul class="tags" style="margin-top:12px">
+          <li>Governance of AI-enabled BI</li>
+          <li>Predictive analytics in manufacturing</li>
+          <li>Data, model, and concept drift</li>
+          <li>KPI definition control</li>
+          <li>Data lineage</li>
+          <li>Validation by deliberate failure</li>
+          <li>NIST AI RMF profiles</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap">
+      <h2>Publications</h2>
+      <p class="sub">Six refereed journal articles. Citation counts are from Google Scholar as of December 2, 2026.</p>
+      <ol class="pubs">
+        <li>
+          <div class="year">2025</div>
+          <div>
+            <div class="title">Role of AI and Data Science in Data-Driven Decision-Making for IT Business Intelligence: A Systematic Literature Review</div>
+            <div class="meta"><span class="me">M. N. H. Mamun</span>. <em>ASRC Procedia: Global Perspectives in Science and Scholarship</em>, 1(1), 564&ndash;588.</div>
+          </div>
+          <div class="cites"><b>73</b><span>citations</span></div>
+        </li>
+        <li>
+          <div class="year">2022</div>
+          <div>
+            <div class="title">Strategic Decision-Making in Digital Retail Supply Chains: Harnessing AI-Driven Business Intelligence from Customer Data</div>
+            <div class="meta"><span class="me">M. N. H. Mamun</span>, M. M. Rahman, D. Goswami. <em>Review of Applied Science and Technology</em>, 1(3), 1&ndash;31.</div>
+          </div>
+          <div class="cites"><b>59</b><span>citations</span></div>
+        </li>
+        <li>
+          <div class="year">2024</div>
+          <div>
+            <div class="title">Business Intelligence Systems in Finance and Accounting: A Review of Real-Time Dashboarding Using Power BI &amp; Tableau</div>
+            <div class="meta">M. Mohiuddin, <span class="me">M. N. H. Mamun</span>, M. H. Zamil. <em>American Journal of Scholarly Research and Innovation</em>, 3(2), 52&ndash;79.</div>
+          </div>
+          <div class="cites"><b>55</b><span>citations</span></div>
+        </li>
+        <li>
+          <div class="year">2024</div>
+          <div>
+            <div class="title">Integration of Artificial Intelligence and DevOps in Scalable and Agile Product Development: A Systematic Literature Review on Frameworks</div>
+            <div class="meta"><span class="me">M. N. H. Mamun</span>. <em>ASRC Procedia: Global Perspectives in Science and Scholarship</em>, 4(1), 1&ndash;32.</div>
+          </div>
+          <div class="cites"><b>44</b><span>citations</span></div>
+        </li>
+        <li>
+          <div class="year">2023</div>
+          <div>
+            <div class="title">Integrating Tableau, SQL, and Visualization for Dashboard-Driven Decision Support: A Systematic Review</div>
+            <div class="meta">M. Akter, <span class="me">M. N. H. Mamun</span>. <em>American Journal of Advanced Technology and Engineering Solutions</em>, 3(1), 1&ndash;30.</div>
+          </div>
+          <div class="cites"><b>38</b><span>citations</span></div>
+        </li>
+        <li>
+          <div class="year">2025</div>
+          <div>
+            <div class="title">Advancements in Machine Learning for Customer Retention: A Systematic Literature Review of Predictive Models and Churn Analysis</div>
+            <div class="meta"><span class="me">M. N. H. Mamun</span>. <em>Journal of Sustainable Development and Policy</em>, 1(1), 250&ndash;284.</div>
+          </div>
+          <div class="cites"><b>19</b><span>citations</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <h2>Open tools</h2>
+      <p class="sub">Four small Python tools, released in December 2026 under the MIT license, that implement the first controls of the library. They are version 0.1 and are tested on synthetic data.</p>
+      <div class="cards">
+        <div class="card">
+          <code>kpi-guard</code>
+          <p>Versioned KPI definitions with change control. Fails loudly when a definition changes without approval or differs between sites.</p>
+          <a href="https://github.com/MdNurHasanMamun/kpi-guard" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+        <div class="card">
+          <code>feed-check</code>
+          <p>Freshness and completeness checks for the data feeds behind a dashboard, in Python and SQL.</p>
+          <a href="https://github.com/MdNurHasanMamun/feed-check" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+        <div class="card">
+          <code>drift-sentinel</code>
+          <p>Input drift, prediction drift, and performance checks for deployed models, turned into a decision: continue, warn, suspend, or roll back.</p>
+          <a href="https://github.com/MdNurHasanMamun/drift-sentinel" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+        <div class="card">
+          <code>failure-drill</code>
+          <p>Validates monitoring controls by deliberately breaking a working system, then reports detection rate, time to detection, false alarms, and the misses.</p>
+          <a href="https://github.com/MdNurHasanMamun/failure-drill" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <p class="note"><strong>First development run.</strong> On synthetic plant data, with acceptance thresholds fixed before the run, three of the four controls were accepted. The KPI-shift check was rejected: it caught a 40% change in how one plant counts scrap in 16 of 20 trials against a target of 18. The misses are published in the <a href="https://github.com/MdNurHasanMamun/failure-drill/blob/main/examples/report_toolkit/report.md" rel="noopener">report</a>.</p>
+    </div>
+  </section>
+
+  <section id="background">
+    <div class="wrap two">
+      <div>
+        <h2>Education</h2>
+        <ul class="timeline" style="margin-top:22px">
+          <li>
+            <div class="when">2026 &ndash; PRESENT</div>
+            <h3>Doctor of Information Technology (in progress)</h3>
+            <p>Trine University, College of Graduate and Professional Studies</p>
+          </li>
+          <li>
+            <div class="when">2026</div>
+            <h3>M.S., Business Analytics</h3>
+            <p>Trine University. GPA 3.70/4.00. Operations analytics, data mining and visualization, data science and big data, statistics and quantitative methods.</p>
+          </li>
+          <li>
+            <div class="when">2023</div>
+            <h3>B.S., Computer Science and Engineering</h3>
+            <p>Daffodil International University, Dhaka, Bangladesh. CGPA 3.65/4.00. Completed while employed full time.</p>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2>Experience</h2>
+        <ul class="timeline" style="margin-top:22px">
+          <li>
+            <div class="when">2020 &ndash; 2023</div>
+            <h3>Intern to Principal Data Scientist</h3>
+            <p>Karnaphuli Limited, maritime shipping, Dhaka. Machine-learning models for predictive maintenance of ship engines, fleet analysis for fuel and route efficiency, procurement cost dashboards, and statistical risk analysis for pre-purchase ship inspection.</p>
+          </li>
+        </ul>
+        <h3 style="margin-top:8px">Technical skills</h3>
+        <ul class="tags" style="margin-top:12px">
+          <li>Python</li><li>scikit-learn</li><li>pandas</li><li>NumPy</li><li>SQL</li>
+          <li>Predictive modeling</li><li>Anomaly detection</li><li>Tableau</li><li>Power BI</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap two">
+      <div>
+        <h2>Service and recognition</h2>
+        <h3 style="margin-top:22px">Award</h3>
+        <ul class="plain" style="margin-top:8px">
+          <li>Best Online Paper Presentation Award, American Scholarly Research Conference (ASRC), June 2025</li>
+        </ul>
+        <h3 style="margin-top:22px">Peer reviewer</h3>
+        <ul class="plain" style="margin-top:8px">
+          <li>American Journal of Data Science and Analytics</li>
+          <li>Journal of Sustainable Development and Policy</li>
+          <li>International Journal of Scientific Interdisciplinary Research</li>
+        </ul>
+        <h3 style="margin-top:22px">Media</h3>
+        <ul class="plain" style="margin-top:8px">
+          <li>Interview, &ldquo;Governance for AI-Enabled Enterprise Decision Systems,&rdquo; <em>The Daily Morning Voice</em> (Dhaka), July 19, 2026</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Memberships</h2>
+        <ul class="plain" style="margin-top:22px">
+          <li>INFORMS, Institute for Operations Research and the Management Sciences</li>
+          <li>IEEE, Associate Member</li>
+          <li>American Statistical Association</li>
+          <li>International Society for Data Science and Analytics</li>
+        </ul>
+        <h3 style="margin-top:22px">Certifications</h3>
+        <ul class="plain" style="margin-top:8px">
+          <li>Google Cloud Platform Business Professional Accreditation</li>
+          <li>Machine Learning with Python, IBM Cognitive Class</li>
+          <li>Apsara Clouder FinTech Solution, Alibaba Cloud Academy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Md Nur Hasan Mamun</span>
+    <span><a href="https://scholar.google.com/citations?user=ktFRGFYAAAAJ" rel="noopener">Google Scholar</a> &middot; <a href="https://github.com/MdNurHasanMamun" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
